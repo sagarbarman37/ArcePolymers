@@ -10,11 +10,14 @@
     href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
     rel="stylesheet"
     />
+    <script type="module" src="./index.js" defer></script>
 </head>
 <body class="h-screen">
     <div class=" px-3 md:px-4 lg:px-6 xl:8">
-        <div class="lg:pt-4 flex flex-col gap-2.5 lg:gap-10 mt-2">
-            <nav class="flex-1 flex justify-end items-center gap-4 lg:pt-3pr-2 shadow-[0_10px_10px_rgba(0,0,0,0.05)]">
+        <!-- Hero Section -->
+        <div class="lg:pt-4 flex flex-col gap-2.5 lg:gap-10 relative">
+            <!-- Navbar -->
+            <nav class="flex-1 pt-2 flex justify-end items-center gap-4 lg:pt-3pr-2 shadow-[0_10px_10px_rgba(0,0,0,0.05)]">
                 <div class="flex-1 flex items-center gap-1 ">
                     <img src="./assecets/logo.png" alt="LOGO"
                     class="w-10 h-10 px-2 pb-2 lg:w-16 lg:h-14 "
@@ -26,8 +29,27 @@
                 <div class="hidden rounded-2xl  lg:block py-1 px-2 hover:border-b-2 lg:text-lg lg:font-bold cursor-pointer">Infrastructure</div>
                 <div class="hidden rounded-2xl  lg:block py-1 px-2 hover:border-b-2 lg:text-lg lg:font-bold cursor-pointer">About Us</div>
                 <div class="hidden rounded-2xl  lg:block py-1 px-2 hover:border-b-2 lg:text-lg lg:font-bold cursor-pointer">Contact Us</div>
-                <i class="ri-menu-line p-0 font-bold text-2xl lg:hidden mr-2 cursor-pointer"></i>
+                <i id="menuBTN" class="ri-menu-line p-0 font-bold text-2xl lg:hidden mr-2 cursor-pointer"></i>
             </nav>
+            <!-- Navbar end -->
+            
+            <!-- Side navbar -->
+            <div id="sideBar" class="hidden lg:hidden h-[90vh] w-[70%] sm:w-[50%] md:w-[50%] flex-col gap-5 px-5 absolute right-0 top-0 backdrop-blur-sm rounded-xl">
+                <i id="closeBTN" class="ri-close-large-line my-6 w-fit font-bold rounded-lg text-2xl border"></i>
+                <div class="h-10 flex justify-start items-center pl-5 bg-[#2c7ebf] text-white rounded-lg text-lg cursor-pointer hover:bg-[#04589c]">Home</div>
+                <div class="h-10 flex justify-start items-center pl-5 bg-[#2c7ebf] text-white rounded-lg text-lg cursor-pointer hover:bg-[#04589c]">Products</div>
+                <div class="h-10 flex justify-start items-center pl-5 bg-[#2c7ebf] text-white rounded-lg text-lg cursor-pointer hover:bg-[#04589c]">Infrastructure</div>
+                <div class="h-10 flex justify-start items-center pl-5 bg-[#2c7ebf] text-white rounded-lg text-lg cursor-pointer hover:bg-[#04589c]">About Us</div>
+                <div class="h-10 flex justify-start items-center pl-5 bg-[#2c7ebf] text-white rounded-lg text-lg cursor-pointer hover:bg-[#04589c]">Contact Us</div>
+                <div class="flex items-end justify-center gap-8 pb-8 text-black cursor-pointer flex-1 flex-wrap">
+                    <i class="ri-facebook-circle-fill text-3xl border rounded-lg"></i>
+                    <i class="ri-linkedin-box-fill text-3xl border rounded-lg"></i>
+                    <i class="ri-twitter-x-fill text-3xl border rounded-lg"></i>
+                </div>
+            </div>
+            <!-- Side Navbar end -->
+
+             <!-- Main Section start -->
             <main class="flex-8 lg:flex lg:gap-4 lg:flex-row-reverse">
 
                 <div class="flex-1 flex items-end">
@@ -44,13 +66,12 @@
                     <p class="font-sans mt-2 text-wrap indent-1 ">Backed by our parent company, ACME TOOLINGS, we provide complete end-to-end solutions from tool design and development to precision moulding and product assembly.</p>
                     <p class="font-sans mt-2 text-wrap indent-1 ">This collaboration ensures seamless integration, superior quality, and faster turnaround for every customer requirement.</p>
                     <button class="py-3 px-4 bg-[#2c7ebf] rounded-2xl my-6 lg:my-0 text-white font-serif lg:mt-5 cursor-pointer hover:bg-[#04589c] ">Know About The Products</button>
-                    </div>
+                </div>
                 
             </main>
+            <!-- Main Section end -->
         </div>
-
-
-
+        <!-- Hero section end -->
     </div>
     
 </body>
